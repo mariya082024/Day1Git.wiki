@@ -119,6 +119,8 @@ This will open a new request tab in Postman.
 Let's walk through the different parts of the request interface:
 
 ![Request Interface](./assets/request-interface.png)
+![image](https://github.com/user-attachments/assets/4d98b0dd-d0ee-438a-902a-4027ced9803e)
+
 
 1. **Request Name**: This is where you label your request for easy identification. You have the flexibility to name it anything that helps you remember its purpose. For instance, a request to fetch blog posts could be named `Get Posts`.
 2. **Request Method:** Here, you'll find a dropdown menu listing different types of `HTTP` requests. The default selection is `GET`, but you can change it to other methods like `POST`, `PUT`, etc., by selecting from this menu.
@@ -143,6 +145,8 @@ In the bottom part of the interface, we can see the response from the API.
 Let's dive into the different parts of the response:
 
 ![Response Interface](./assets/response-interface.png)
+![image](https://github.com/user-attachments/assets/5b53256e-29d3-4a76-a9f8-37664fde9802)
+
 
 1. **Body** - The body of the response. This is where we will see the data returned from the API.
 2. **Headers** - The headers of the response. This is where we will see the headers returned from the API.
