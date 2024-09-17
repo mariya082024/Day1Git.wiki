@@ -11,6 +11,8 @@ Welcome to the Postman Setup lab. In this lab, we will guide you through install
 Let's take a look at where Postman fits into the client-server relationship.
 
 ![Postman request-response flow](./assets/postman-flow.png)
+![image](https://github.com/user-attachments/assets/c17ab477-7445-4f5b-a88d-f6d3589b4c8e)
+
 
 Postman is a tool that allows us to make requests to a URL and then process the response. Above, we can see that without a browser or code, we can:
 
